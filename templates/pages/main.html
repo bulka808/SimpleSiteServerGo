@@ -1,0 +1,20 @@
+{{define "main"}}
+
+{{template "header" .}}
+<div class="main">
+    <div class="container">
+        <h1>Главная</h1>
+        <p>Это простой тестовый сайтик, написанный для того чтобы проверить смогу ли я, а еще для того чтобы
+            "поиграться" с <a href="https://ru.wikipedia.org/wiki/Yggdrasil">Yggdrasil.</a></p>
+
+        <figure class="image-with-caption">
+            <img src="static/ygg_screenshot.png" alt="картинка со структурой сети yggdrasil">
+            <figcaption>Вот так выглядит структура сети yggdrasil</figcaption>
+        </figure>
+        <p>Данный проект меня очень заинтересовал, с одной стороны - возможностью обходить некоторые ограничения(да-да РКН),
+        с другой - возможностью получить "белый" IPv6 адрес из неиспользуемого сегмента с маской 200::/7.
+        </p>
+    </div>
+</div>
+{{template "footer" .}}
+{{end}}
